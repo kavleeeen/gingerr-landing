@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ginger: a weekly meal plan from one voice note</title>
+<meta name="description" content="Ginger plans breakfast, lunch and dinner around your budget, household, diets and supermarket. Set it up with one voice note, then see what the week actually cost.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="/">Ginger</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#week">How a week works</a>
+      <a href="#pricing">Prices</a>
+      <a href="terms.html">Terms</a>
+      <a href="refund.html">Refunds</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Say it once. Get a week of meals that fits your budget.</h1>
+        <p class="hero-lede">Ginger plans breakfast, lunch and dinner around who’s eating, what you can spend and where you shop. Setup is one voice note, not a dozen screens.</p>
+        <div class="hero-links">
+          <a class="button" href="app/">Plan my first week</a>
+          <a href="#pricing">See the prices</a>
+        </div>
+      </div>
+
+      <div class="note" id="note">
+        <div class="note-top">
+          <button class="mic" id="mic" type="button" aria-label="Play the example voice note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+          </button>
+          <div>
+            <p class="note-prompt">Tell me who’s eating, your budget and where you shop.</p>
+            <p class="note-hint" id="hint">Press the microphone to hear an example.</p>
+          </div>
+        </div>
+
+        <p class="transcript" id="transcript">“We’re two adults and two kids. I shop at Aldi, about a hundred and twenty dollars a week. My daughter’s vegetarian and my son can’t have nuts. We’ve got an air fryer and a slow cooker, and thirty minutes is the most I’ve got on weeknights. Breakfast, lunch and dinner, five days.”</p>
+
+        <div class="heard" aria-live="polite">
+          <p class="heard-label">What Ginger understood. Tap anything to change it.</p>
+          <ul class="chips" id="chips">
+            <li>4 people</li>
+            <li>$120 a week</li>
+            <li>Aldi</li>
+            <li>1 vegetarian</li>
+            <li class="allergy">Nut allergy</li>
+            <li>Air fryer</li>
+            <li>Slow cooker</li>
+            <li>30 minutes</li>
+            <li>3 meals a day</li>
+            <li>5 days</li>
+          </ul>
+          <p class="bill" id="bill">About $104 of your $120 <small>an estimate, before you shop</small></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="band-head">
+        <h2>A planner that listens, then checks its own maths</h2>
+      </div>
+      <div class="three">
+        <div>
+          <h3>Voice first</h3>
+          <p>Say everything in one go: people, budget, store, diets and allergies, appliances, time. Prefer to tap or type? The same questions are there in seven screens or fewer.</p>
+        </div>
+        <div>
+          <h3>A real spending loop</h3>
+          <p>You see an estimated grocery bill before the shop. Afterwards you tell Ginger what you actually spent, and it reports savings from your numbers only.</p>
+        </div>
+        <div>
+          <h3>A leftovers check-in</h3>
+          <p>One quick question after a planned meal. If there’s food left, or you didn’t cook, the rest of the week moves to match.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="week">
+    <div class="wrap">
+      <div class="band-head">
+        <h2>How a week works</h2>
+        <p>You set up once. After that the plan, the shop, the spend report and the check-in repeat each week, and every answer adjusts the next plan.</p>
+      </div>
+      <ol class="week">
+        <li><div><h3>Tell Ginger about your household</h3><p>Speak for up to a minute, or tap through the same questions.</p><p class="once">Once, at setup</p></div></li>
+        <li><div><h3>Confirm what it understood</h3><p>Your answers come back as a card you can correct. Allergies are always shown back before any plan is made.</p><p class="once">Once, at setup</p></div></li>
+        <li><div><h3>Get the week’s plan</h3><p>Breakfast, lunch and dinner for five days, or seven. Each meal shows its time, servings, estimated cost and appliance. Swap any meal in one tap.</p></div></li>
+        <li><div><h3>Shop from one list</h3><p>Grouped by aisle and written as packs a shop sells. Salt, oil and other basics sit in a separate “check you have these” list.</p></div></li>
+        <li><div><h3>Say what it came to</h3><p>Type the total or photograph the receipt. Ginger reads the total, store and date, then deletes the photo.</p></div></li>
+        <li><div><h3>Answer the leftovers question</h3><p>Next week’s plan uses what you told it, including smaller portions if food keeps being left.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split">
+      <div class="band-head">
+        <h2>Savings worked out from what you spent</h2>
+        <p>Before the shop, Ginger shows an estimate and calls it one. If the week is over budget, it offers cheaper swaps until it fits.</p>
+        <p>No savings figure appears until you enter your actual spend. Then you see two: how far under budget you came, and how that compares with your usual week.</p>
+      </div>
+      <div class="receipt" aria-label="Example week">
+        <dl>
+          <div class="row"><dt>Your budget</dt><dd>$120</dd></div>
+          <div class="row"><dt>Your usual week</dt><dd>$150</dd></div>
+          <div class="row"><dt>Ginger’s estimate</dt><dd>$104</dd></div>
+          <div class="row total"><dt>You spent</dt><dd>$111</dd></div>
+        </dl>
+        <p class="saved">$9 under budget</p>
+        <p class="saved">$39 less than your usual week</p>
+        <p class="receipt-note">An example with made-up numbers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="band-head">
+        <h2>Recipes checked by a person</h2>
+        <p>Every recipe in Ginger has been checked by hand for complete steps, seasoning and a photo that matches the ingredients. AI chooses and scales recipes for your household. It does not invent dishes.</p>
+        <p>Diets, allergies and appliances are matched exactly. A nut allergy rules out every recipe that contains nuts.</p>
+      </div>
+      <table class="answers">
+        <caption>“How did the chicken traybake go?”</caption>
+        <tbody>
+          <tr><th scope="row">All eaten</th><td>Nothing changes.</td></tr>
+          <tr><th scope="row">Some left</th><td>Ginger offers it as tomorrow’s lunch and takes the planned lunch off your list, or uses it in place of a later dinner.</td></tr>
+          <tr><th scope="row">Didn’t cook it</th><td>The meal moves to another night and its fresh ingredients are marked “use soon”.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="band pricing" id="pricing">
+    <div class="wrap">
+      <div class="band-head">
+        <h2>Prices, including the one that renews</h2>
+        <p>There is no free trial. You set up and see your own first week, with meal names and the estimated bill, before you pay anything. Paying unlocks the recipes and the shopping list.</p>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Weekly</h3>
+          <p class="price">$1 <span>today, then $10 a week</span></p>
+          <p>$1 unlocks your first recipe and starts your weekly plan. Seven days later the plan renews at $10 a week, and keeps renewing each week until you cancel.</p>
+        </div>
+        <div class="plan">
+          <h3>Monthly</h3>
+          <p class="price">$15 <span>a month</span></p>
+          <p>Everything in the weekly plan, charged once a month. Renews each month until you cancel.</p>
+        </div>
+      </div>
+      <ul class="terms-list">
+        <li>The checkout shows both amounts and the date of your first $10 charge.</li>
+        <li>You get an email reminder two days before that charge.</li>
+        <li>Cancelling takes one tap, from inside the app.</li>
+        <li>Prices are in US dollars. Prices for the United Kingdom, Canada and Australia are shown at checkout.</li>
+      </ul>
+      <a class="button" href="app/">Plan my first week</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Ginger is a web app for your phone’s browser, in English, for the United States, United Kingdom, Canada and Australia.</p>
+    <nav aria-label="Legal">
+      <a href="terms.html">Terms and conditions</a>
+      <a href="refund.html">Refund policy</a>
+      <a href="privacy.html">Privacy policy</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="demo.js"></script>
+</body>
+</html>
